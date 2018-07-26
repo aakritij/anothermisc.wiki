@@ -11,3 +11,4 @@ All form elements are considered as controls
 * [(ngModel)] - two way binding, can be used in forms to set default value and take values from form as well.
 
 
+npm install rxjs-compat@6.1.0 --save
